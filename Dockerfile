@@ -3,7 +3,7 @@ FROM node:26.14.0-alpine AS build
 
 RUN apk add --no-cache git ca-certificates && update-ca-certificates
 # Pin Bun >=1.4.4 for the same Brotli decoder CVE.
-RUN npm install -g bun@1.4.4
+RUN npm install -g bun@1.4.5
 
 WORKDIR /app
 
