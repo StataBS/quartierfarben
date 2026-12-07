@@ -7,7 +7,7 @@ RUN npm install -g bun@1.4.4
 
 WORKDIR /app
 
-COPY package.json package-lock.json .npmrc ./
+COPY package.json bun.lock .npmrc ./
 RUN bun install --ci
 
 COPY . .
