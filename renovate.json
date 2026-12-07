@@ -2,6 +2,7 @@
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "extends": ["config:recommended"],
   "osvVulnerabilityAlerts": true,
+  "platformAutomerge": false,
   "vulnerabilityAlerts": {
     "groupName": null,
     "labels": ["security"]
