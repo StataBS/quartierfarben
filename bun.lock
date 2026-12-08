@@ -30,7 +30,7 @@
       "devDependencies": {
         "@fontsource/fira-mono": "^5.3.0",
         "@neoconfetti/svelte": "^2.2.2",
-        "@sveltejs/adapter-auto": "^9.0.0",
+        "@sveltejs/adapter-auto": "^10.0.0",
         "@sveltejs/adapter-netlify": "^7.0.1",
         "@sveltejs/adapter-static": "^4.0.0",
         "@sveltejs/kit": "^3.1.0",
@@ -227,7 +227,7 @@
 
     "@sveltejs/acorn-typescript": ["@sveltejs/acorn-typescript@1.0.13", "", { "peerDependencies": { "acorn": "^8.9.0" } }, "sha512-wgKggnhZVL9Bfx1OaKKTrYY9BFRk6C8UAkQNUcIv1+llzYrIqy+RZm5HPKzn0NpEBvTVhTqB4kQyllZywsRBRQ=="],
 
-    "@sveltejs/adapter-auto": ["@sveltejs/adapter-auto@9.0.0", "", { "peerDependencies": { "@sveltejs/kit": "^3.0.0-next.0" } }, "sha512-AV89HWxrAWoT6/TmuALWcLookGPmIsv1mDIxKORRvf0fjHWr9qX753FU/xPFh9fsmF84abrvK79Czr5HmIIPhw=="],
+    "@sveltejs/adapter-auto": ["@sveltejs/adapter-auto@10.0.0", "", { "peerDependencies": { "@sveltejs/kit": "^3.4.0" } }, "sha512-eWIy3jZ26eWEx6jDC02OeniQp1y/Yl6SjQwFeFLUaUtD9vMts37t/TNJgdJhxK2UIAMAvv4fAsAbXxvIKPBsAw=="],
 
     "@sveltejs/adapter-netlify": ["@sveltejs/adapter-netlify@7.1.0", "", { "dependencies": { "@netlify/types": "^3.0.0", "rolldown": "^1.2.3" }, "peerDependencies": { "@sveltejs/kit": "^3.0.0-next.0" } }, "sha512-j1LMnIrYVIQLsiXG7fbKoZC8zMhWvXT3Bgb3ibp5v24VvLYh7eRo/7a26Xi5Lco6ytwy6i2DqTc62rqJ4qokSw=="],
 
@@ -781,7 +781,7 @@
 
     "postcss-unique-selectors": ["postcss-unique-selectors@7.0.7", "", { "dependencies": { "postcss-selector-parser": "^7.1.1" }, "peerDependencies": { "postcss": "^8.5.13" } }, "sha512-d+sCkaRnSefghOUdH8CMJZV9yUQhj2ojpe8Nw/lA+LV1UOfeleGkLTl6XdCFFSai9UJ+DJPb69FFuqthXYsY8w=="],
 
-    "postcss-url-copy": ["postcss-url-copy@github:thormeier/postcss-url-copy#1eb2f112d85702e811ba2791902a71c8daf34bfc", { "peerDependencies": { "postcss": "^8.4.27" } }, "1eb2f112d85702e811ba2791902a71c8daf34bfc"],
+    "postcss-url-copy": ["postcss-url-copy@github:thormeier/postcss-url-copy#1eb2f112d85702e811ba2791902a71c8daf34bfc", { "peerDependencies": { "postcss": "^8.4.27" } }, "1eb2f112d85702e811ba2791902a71c8daf34bfc", "sha512-D8yil2BnONJZvkaIxr1VKPshzS2UnDaubVdQOngs056MDFvs0nl2AoRogpFqVyNGsU1W+XS3LqPdha619yY78Q=="],
 
     "postcss-value-parser": ["postcss-value-parser@4.2.0", "", {}, "sha512-1NNCs6uurfkVbeXG4S8JFT9t19m45ICnif8zWLd5oPSZ50QnwMfK+H3jv408d4jw/7Bttv5axS5IiHoLaVNHeQ=="],
 
